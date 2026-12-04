@@ -12,3 +12,6 @@ dependencies = [
     "requests>=2.32.4",
     "sc-foundation-services>=3.3.0",
 ]
+
+[tool.pyutil]
+managed_scripts = ["launch.sh"]
